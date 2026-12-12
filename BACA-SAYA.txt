@@ -1,0 +1,6 @@
+CARA MENDAPATKAN APK (tanpa Android Studio)
+1. Buat akun di github.com (gratis), lalu buat repository baru (New repository).
+2. Upload SEMUA isi folder ini ke repository (termasuk folder .github dan www).
+3. Buka tab "Actions" > "Build APK" > "Run workflow". Tunggu +-5 menit.
+4. Buka hasil run yang hijau, unduh "medaliku-bakoh-apk" di bagian Artifacts, ekstrak zip-nya.
+5. Kirim app-debug.apk ke HP, buka, izinkan "install dari sumber tidak dikenal".
